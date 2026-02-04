@@ -1,0 +1,27 @@
+# Byte-compiled / Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+
+# PyCharm project files
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit / temp files
+.streamlit/
+
+# Fortran build artifacts
+fortran/*.o
+fortran/*.mod
+fortran/allDigitsOdd   # compiled executable
+
+# Logs or temporary files
+*.log
