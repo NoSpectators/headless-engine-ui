@@ -28,6 +28,7 @@ This project shows how legacy scientific code can be integrated into a modern in
 
 ## Project Structure
 headless-engine-ui/
+```
 │
 ├── fortran/
 │ ├── allDigitsOdd.f95 # Fortran source code
@@ -40,7 +41,7 @@ headless-engine-ui/
 │
 ├── README.md # This file
 └── .gitignore
-
+```
 ---
 
 ## Requirements
